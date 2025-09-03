@@ -87,36 +87,4 @@ class RuleController extends Controller
 
         return response()->json(['message' => "Rule applied to {$applied} products."]);
     }
-
-    /**
-     * Display the specified resource.
-     */
-    public function show(Rule $rule)
-    {
-        //
-    }
-
-    /**
-     * Show the form for editing the specified resource.
-     */
-    public function edit(Rule $rule)
-    {
-        //
-    }
-
-    /**
-     * Update the specified resource in storage.
-     */
-    public function update(Request $request, Rule $rule)
-    {
-        //
-    }
-
-    /**
-     * Remove the specified resource from storage.
-     */
-    public function destroy(Rule $rule)
-    {
-        //
-    }
 }
